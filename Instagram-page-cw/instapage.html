@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #f0f0f0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        .phone {
+            width: 375px;
+            height: 812px;
+            background-color: white;
+            border-radius: 40px;
+            border: 12px solid #000;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .phone-content {
+            flex: 1;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 16px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .header-title {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .profile-section {
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .profile-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 16px;
+        }
+
+        .profile-pic {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #e0e0e0;
+        }
+
+        .stats {
+            display: flex;
+            gap: 20px;
+            flex: 1;
+            justify-content: flex-end;
+        }
+
+        .stat {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .stat-number {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .profile-name {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .profile-category {
+            font-size: 12px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .profile-bio {
+            font-size: 13px;
+            line-height: 1.4;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .profile-link {
+            font-size: 12px;
+            color: #0095f6;
+            text-decoration: none;
+        }
+
+        .followers-info {
+            font-size: 12px;
+            color: #666;
+            margin-top: 8px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 10px;
+            border: none;
+            border-radius: 6px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px solid #e0e0e0;
+        }
+
+        .btn-follow {
+            background-color: #0095f6;
+            color: white;
+            border: none;
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .tab {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            color: #666;
+            text-decoration: none;
+            font-size: 12px;
+        }
+
+        .tab-icon {
+            width: 32px;
+            height: 32px;
+            background-color: #e0e0e0;
+            border-radius: 6px;
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2px;
+            padding: 2px;
+        }
+
+        .grid-item {
+            width: calc(33.333% - 1.33px);
+            aspect-ratio: 1;
+            background-color: #e0e0e0;
+            border-radius: 2px;
+        }
+
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #ccc;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="phone">
+        <div class="phone-content">
+            
+            <div class="header">
+                <span style="font-size: 24px;">←</span>
+                <span class="header-title">sproutsocial</span>
+                <span style="font-size: 24px;">⋯</span>
+            </div>
+
+            
+            <div class="profile-section">
+                <div class="profile-header">
+                    <div class="profile-pic"></div>
+                    <div class="stats">
+                        <div class="stat">
+                            <div class="stat-number">707</div>
+                            <div class="stat-label">Posts</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">18.1K</div>
+                            <div class="stat-label">Followers</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">1,005</div>
+                            <div class="stat-label">Following</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-name">Sprout Social</div>
+                <div class="profile-category">Product/Service</div>
+                <div class="profile-bio">We build social media software that enables brands to create real connection. Sharing how #TeamSprout works, thinks and plays here.</div>
+                <a href="#" class="profile-link">bit.ly/2Ci0dod</a>
+                <div class="followers-info">Followed by catlossi83, annhandley and 10 others</div>
+
+                <div class="buttons">
+                    <button class="btn btn-follow">Follow</button>
+                    <button class="btn">Message</button>
+                    <button class="btn">Contact</button>
+                    <button class="btn">⋮</button>
+                </div>
+            </div>
+
+            
+            <div class="tabs">
+                <a href="#" class="tab">
+                    <div class="tab-icon"></div>
+                    <span>Spotlights</span>
+                </a>
+                <a href="#" class="tab">
+                    <div class="tab-icon"></div>
+                    <span>Index XV</span>
+                </a>
+                <a href="#" class="tab">
+                    <div class="tab-icon"></div>
+                    <span>Adapt</span>
+                </a>
+                <a href="#" class="tab">
+                    <div class="tab-icon"></div>
+                    <span>Insights</span>
+                </a>
+                <a href="#" class="tab">
+                    <div class="tab-icon"></div>
+                    <span>Always On</span>
+                </a>
+            </div>
+
+            
+            <div class="grid">
+                <div class="grid-item"></div>
+                <div class="grid-item"></div>
+                <div class="grid-item"></div>
+                <div class="grid-item"></div>
+                <div class="grid-item"></div>
+                <div class="grid-item"></div>
+                <div class="grid-item"></div>
+                <div class="grid-item"></div>
+                <div class="grid-item"></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
